@@ -1,0 +1,229 @@
+
+/* start variable */
+:root {
+    --mainColor : #BE9278 ;
+}
+/* end  variable */
+
+
+
+
+
+/* start global rule */
+
+html{
+    scroll-behavior: smooth;
+}
+ul{
+    list-style: none;
+}
+img{
+    width: 100%;
+}
+a{
+    text-decoration: none;
+}
+/* end global rule */
+
+
+
+
+
+
+    nav .visit,
+    #home button ,
+    #About button,
+     #intro span,
+      #vedioo i {
+        background-color: var(--mainColor);
+    }
+      
+    nav .logo,
+    .numbers li a,
+    footer h4,
+    footer .diff,
+    .social div {
+        color: var(--mainColor);
+      }
+
+
+
+
+      
+
+/* start home */
+    #home ,footer{
+    background-image: url(../images/footer-bg.png.webp);
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    }
+
+    #home h1 {
+        font-size: 3.5rem; 
+    }
+    #home p {
+         
+        animation-delay: 0.7s;
+    }
+    #home button {
+        animation-delay: 0.9s;
+    }
+/* end home */
+
+.timeTwo{
+    animation-delay: 0.7s;
+}
+.timeThree{
+    animation-delay: 0.9s;
+}
+.timeFrou{
+    animation-delay: 1.1s;
+}
+
+/* intro section  */
+
+#intro .image img ,
+#intro span , 
+#intro a{
+    transition: all 0.5s;
+}
+#intro span{
+    border-color: var(--mainColor) !important;
+}
+    #intro .col-md-4:hover .image img{
+        scale: 1.2 ;
+    }
+    #intro .col-md-4:hover span{
+        background-color: white;
+        color: var(--mainColor) !important;
+    }
+    #intro .col-md-4:hover a{
+        background-color: white;
+        color: var(--mainColor) !important;
+    }
+
+
+
+
+/* end intro section  */
+
+
+
+
+
+/* start service */
+
+    #Services h2{
+        font-size: 3.3125rem;
+    }
+/* end service */
+
+
+
+/* start vedio section */
+    .video-placeholder {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%; 
+      background-image: url('../images/instra2.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    #vedioo i{
+         font-size: 3rem;
+        background-color: var(--mainColor);
+
+    }
+
+/* end vedio section */
+
+
+/* start blog */
+
+    #Blog h2{
+        font-size: 3.3125rem;
+    }
+
+    #Blog .image .layer{
+        transition: all 0.5s;
+    }
+
+    #Blog .layer{
+                background-color: rgba(0, 0, 0, 0.5);
+                top: 110%;
+                left: 0;
+                right: 0;
+                bottom: 0;
+
+
+    }
+
+    #Blog .col-md-6:hover .layer{
+        top: 0px !important;
+        bottom: 0;
+        transition: all 0.5;
+    }
+
+
+/* end blog */
+
+/* about section */
+#About .main::before {
+    position: absolute;
+    content: "";
+    background: #F2E1D9;
+    width: 68%;
+    height: 100%;
+    z-index: -9;
+    right: 0;
+    top: 0;
+}
+
+ #About .offer{
+    background-image: url(../images/visit_bg.png.webp);
+    background-size: 100%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center center;
+    height: 570px;
+    width: 55%;
+    margin: 130px 0;
+ }
+
+ #About .details{
+    width: 41%;
+    padding: 20px 20px 20px 50px
+ }
+
+ #About h2{
+    font-size: 56px;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 22px;
+        color: #101A31
+ }
+
+ #About .top{
+    color: #010A44;
+    line-height: 1.7;
+    font-size: 18px
+ }
+ #About .bottomm{
+    margin-bottom: 41px;
+    font-size: 14px;
+    color: #10285d;
+    line-height: 30px
+ }
+
+/* about section */
+
+.social div{
+    
+    background-color: rgba(103, 133, 255, 0.08);
+}
+
